@@ -76,7 +76,7 @@ Research project exploring AI tools for log analysis, incident triage, and opera
 
 **SOC Analyst (Level 1) — PGNCOM** (Jul 2026 – Present)
 
-**IT Support — PT Bank Rakyat Indonesia, Cirebon Kartini** (Apr 2024 – Jul 2026)
+**IT Support Specialist — PT Bank Rakyat Indonesia, Cirebon Kartini** (Apr 2024 – Jul 2026)
 
 **IT Infrastructure Intern — CV Indowest Design Furniture** (Oct 2022 – Feb 2023)
 
